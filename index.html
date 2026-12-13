@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>body{margin:0}*{box-sizing:border-box}</style>
+<title>Luxoria</title>
+<meta name="claude:search" content="A black and silver cinematic website for Luxoria, Fabin's video and photo editing studio. It has an animated logo hero, services, Instagram work links, a price list and contact details.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Jost:wght@300;400;500&display=swap">
+<style>
+/* layout: full cinema hero, marquee, film-poster work grid, menu price list */
+:root{--bg:#050506;--panel:#0c0d0f;--fg:#f0f2f5;--mute:#989da6;--line:#24262b;--sv:#cbd0d8;--silver:linear-gradient(100deg,#6f757f 0%,#fff 20%,#9aa0a9 38%,#f6f8fb 55%,#737983 72%,#fff 88%,#6f757f 100%);color-scheme:dark}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font:300 17px/1.7 Jost,system-ui,sans-serif;overflow-x:hidden}
+.wrap{max-width:1040px;margin:auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible{outline:2px solid var(--fg);outline-offset:3px}
+h1,h2,h3,p{margin:0}h1,h2{font-family:Cinzel,"Times New Roman",serif;font-weight:400}
+.shine{background:var(--silver);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 7s linear infinite}
+@keyframes sh{to{background-position:-220% 0}}
+.k{font-size:.68rem;letter-spacing:.45em;text-transform:uppercase;color:var(--sv)}
+.hero{position:relative;min-height:640px;display:grid;place-items:center;text-align:center;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero::before{content:"";position:absolute;inset:-30%;background:radial-gradient(circle at 50% 38%,#3a3f4966,transparent 34%),conic-gradient(from 0deg at 50% 38%,transparent 0 40deg,#cbd0d812 55deg,transparent 75deg 180deg,#cbd0d80d 205deg,transparent 230deg);animation:spin 24s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hero>div{position:relative;padding:72px 0}
+.crown{width:66px;fill:var(--sv);filter:drop-shadow(0 0 14px #cbd0d866)}
+h1{font-size:clamp(2.7rem,12.5vw,8rem);letter-spacing:.07em;line-height:1.15}
+.tag{font:italic 500 clamp(1.4rem,5vw,2.1rem)/1.4 "Cormorant Garamond",serif;color:var(--mute);margin:26px 0 34px}
+.row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn{font:500 .74rem Jost,sans-serif;letter-spacing:.28em;text-transform:uppercase;padding:16px 30px;border:1px solid #454952;border-radius:99px;background:#0006;color:var(--fg);cursor:pointer;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 30px #cbd0d833}
+.btn.fill{background:var(--silver);color:#060607;border-color:transparent}
+.tc{font:.75rem ui-monospace,monospace;letter-spacing:.2em;color:var(--mute);margin-top:38px}.tc::before{content:"● ";color:#e0463c}
+.marq{overflow:hidden;border-bottom:1px solid var(--line);padding:18px 0;white-space:nowrap}
+.marq div{display:inline-flex;animation:mq 26s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+.marq span{font:italic 500 1.5rem "Cormorant Garamond",serif;color:var(--sv);padding-right:28px}.marq span::after{content:"✦";font-size:.7rem;margin-left:28px}
+section{padding-top:104px}
+h2{font-size:clamp(1.9rem,7vw,3.2rem);letter-spacing:.06em;line-height:1.25;margin:8px 0 40px;text-align:center}
+section>.k{display:block;text-align:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:14px}
+@media(min-width:700px){.grid{grid-template-columns:repeat(3,1fr);gap:20px}}
+.card{aspect-ratio:9/14;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;padding:22px 10px;border:1px solid var(--line);border-radius:14px;background:radial-gradient(circle at 50% 30%,#2b2f37,#0b0c0e 70%);transition:transform .3s,border-color .3s,box-shadow .3s}
+.card:hover{transform:translateY(-8px);border-color:var(--sv);box-shadow:0 18px 50px #cbd0d826}
+.card .n{font:400 3.4rem/1 Cinzel,serif;color:#cbd0d840}
+.play{width:56px;height:56px;border-radius:50%;background:var(--silver);position:relative}.play::after{content:"";position:absolute;left:22px;top:18px;border:10px solid transparent;border-left:15px solid #08090a;border-right:0}
+.go{font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+.svcs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));column-gap:48px}
+.svc{border-top:1px solid var(--line);padding:26px 0}.svc h3{font:500 1.9rem "Cormorant Garamond",serif}.svc p{color:var(--mute)}
+.menu{max-width:620px;margin:auto;border:1px solid var(--line);outline:1px solid var(--line);outline-offset:7px;background:var(--panel);padding:16px 22px}
+.price{display:flex;align-items:baseline;gap:12px;padding:15px 0}.price span{font:500 1.45rem "Cormorant Garamond",serif}.price i{flex:1;border-bottom:1px dotted #4a4e57}.price b{font:400 1.15rem Cinzel,serif;color:var(--sv)}.price:hover span{color:var(--sv)}
+.note{text-align:center;color:var(--mute);margin-top:24px;font-size:.92rem}
+.contact{text-align:center;padding:110px 0 130px}
+.num{font:400 clamp(1.6rem,8vw,3.4rem) Cinzel,serif;user-select:all;margin-bottom:28px}
+footer{border-top:1px solid var(--line);padding:24px 0 90px;text-align:center}
+.float{position:fixed;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:5;box-shadow:0 6px 24px #000a}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+<header class="hero"><div class="wrap"><svg class="crown" viewBox="0 0 60 40" aria-hidden="true"><path d="M6 10l12 11L30 4l12 17 12-11-6 22H12zM12 35h36v3H12z"/></svg><h1 class="shine">LUXORIA</h1><div class="k">Video &amp; photo editing</div>
+<p class="tag">Your moments, made cinematic.</p>
+<div class="row"><a class="btn fill" href="#work">Watch our work</a><a class="btn" href="#prices">See prices</a></div>
+<div class="tc" id="tc">00:00:00:00</div></div></header>
+<div class="marq" aria-hidden="true"><div><span>Weddings</span><span>Car reels</span><span>Promotions</span><span>Shop openings</span><span>Engagements</span><span>Baby shoots</span><span>Birthdays</span><span>Weddings</span><span>Car reels</span><span>Promotions</span><span>Shop openings</span><span>Engagements</span><span>Baby shoots</span><span>Birthdays</span></div></div>
+<main class="wrap">
+<section id="work"><span class="k">Portfolio</span><h2>Selected work</h2><div class="grid"><a class="card" href="https://www.instagram.com/reel/Db7lLzQPI2R/"><span class="k">Reel</span><span class="n">01</span><span class="play"></span><span class="go">Watch on Instagram</span></a><a class="card" href="https://www.instagram.com/reel/DguUcW1xOfe/"><span class="k">Reel</span><span class="n">02</span><span class="play"></span><span class="go">Watch on Instagram</span></a><a class="card" href="https://www.instagram.com/reel/DXOrvZxkfso/"><span class="k">Reel</span><span class="n">03</span><span class="play"></span><span class="go">Watch on Instagram</span></a><a class="card" href="https://www.instagram.com/s/aGlnaGxpZ2h0OjE4MTEzNDgwMTQ2NzY2OTg4?story_media_id=3986456791981601622_80439847130"><span class="k">Highlight</span><span class="n">01</span><span class="play"></span><span class="go">Watch on Instagram</span></a><a class="card" href="https://www.instagram.com/s/aGlnaGxpZ2h0OjE4MTEzNDgwMTQ2NzY2OTg4?story_media_id=3986897914474598621_80439847130"><span class="k">Highlight</span><span class="n">02</span><span class="play"></span><span class="go">Watch on Instagram</span></a><a class="card" href="https://www.instagram.com/s/aGlnaGxpZ2h0OjE4MTEzNDgwMTQ2NzY2OTg4?story_media_id=3990945581505805142_80439847130"><span class="k">Highlight</span><span class="n">03</span><span class="play"></span><span class="go">Watch on Instagram</span></a></div></section>
+<section><span class="k">What we do</span><h2>Services</h2><div class="svcs"><div class="svc"><h3>Video editing</h3><p>Reels, wedding and event films, cut to the beat in Premiere Pro.</p></div><div class="svc"><h3>Motion graphics</h3><p>Titles, logo animation and transitions built in After Effects.</p></div><div class="svc"><h3>Photo editing</h3><p>Clean retouching and rich colour for every occasion.</p></div><div class="svc"><h3>Shoot</h3><p>We film your event and deliver the finished edit.</p></div></div></section>
+<section id="prices"><span class="k">Packages</span><h2>Price list</h2><div class="menu"><a class="price" href="https://wa.me/919037128771?text=Hi%20Luxoria%2C%20Wedding%20booking"><span>Wedding</span><i></i><b>₹2,500</b></a><a class="price" href="https://wa.me/919037128771?text=Hi%20Luxoria%2C%20Engagement%20booking"><span>Engagement</span><i></i><b>₹2,000</b></a><a class="price" href="https://wa.me/919037128771?text=Hi%20Luxoria%2C%20Car%20booking"><span>Car</span><i></i><b>₹2,000</b></a><a class="price" href="https://wa.me/919037128771?text=Hi%20Luxoria%2C%20Shop%20opening%20booking"><span>Shop opening</span><i></i><b>₹2,000</b></a><a class="price" href="https://wa.me/919037128771?text=Hi%20Luxoria%2C%20Promotion%20booking"><span>Promotion</span><i></i><b>₹1,500</b></a><a class="price" href="https://wa.me/919037128771?text=Hi%20Luxoria%2C%20Baby%20booking"><span>Baby</span><i></i><b>₹1,500</b></a><a class="price" href="https://wa.me/919037128771?text=Hi%20Luxoria%2C%20Birthday%20booking"><span>Birthday</span><i></i><b>₹800</b></a></div><p class="note">Tap a package to book it on WhatsApp.</p></section>
+<div class="contact"><span class="k">Bookings open</span><h2 class="shine">Let's create<br>something iconic</h2>
+<div class="num" id="num">+91 90371 28771</div>
+<div class="row"><a class="btn fill" href="https://wa.me/919037128771">WhatsApp us</a><button class="btn" id="copy">Copy number</button></div></div>
+</main>
+<footer class="k">Luxoria · Fabin · India</footer>
+<a class="btn fill float" href="https://wa.me/919037128771">Book now</a>
+<script>
+copy.onclick=()=>{const f=()=>{getSelection().selectAllChildren(num);copy.textContent="Number selected"};try{navigator.clipboard.writeText(num.textContent).then(()=>copy.textContent="Copied",f)}catch(e){f()}};
+const t0=Date.now(),p=n=>String(n).padStart(2,"0");
+if(!matchMedia("(prefers-reduced-motion:reduce)").matches)setInterval(()=>{const s=(Date.now()-t0)/1000;tc.textContent=[s/3600,s/60%60,s%60,s%1*24].map(x=>p(Math.floor(x))).join(":")},42);
+</script>
